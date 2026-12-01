@@ -1,0 +1,20 @@
+{
+  "name": "copyfonts-cli",
+  "version": "0.3.0",
+  "description": "Fancy Unicode text (88 styles), big letters, Morse/binary/Wingdings translators, 5600+ symbols, 1250+ kaomoji and text art, in your terminal and on the web.",
+  "bin": { "copyfonts": "dist/copyfonts.js" },
+  "main": "src/core.js",
+  "files": ["dist/copyfonts.js", "src/core.js", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "python3 src/build.py",
+    "check-data": "python3 src/gen_data.py --check",
+    "test": "node test.js",
+    "prepublishOnly": "python3 src/build.py && node test.js"
+  },
+  "engines": { "node": ">=16" },
+  "keywords": ["fancy text", "font generator", "unicode", "fonts", "discord", "instagram", "kaomoji", "lenny face", "symbols", "ascii art", "morse", "cli"],
+  "homepage": "https://copy-fonts.com",
+  "repository": { "type": "git", "url": "git+https://github.com/romainmaxxing/copyfonts.git" },
+  "bugs": { "url": "https://github.com/romainmaxxing/copyfonts/issues" },
+  "license": "MIT"
+}
