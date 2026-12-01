@@ -19,7 +19,7 @@ $ copyfonts "CopyFonts" -s boldScript
 | **Decoration** | 983 emoji combos, 369 dividers, 243 frames, text boxes, nickname generator |
 | **Invisible characters** | blank names and empty messages |
 
-No account. The CLI works offline and never sends anything. The website makes the styles in your browser; for anonymous stats it records page views, likes and, when you copy something, what you typed and what you copied (kept 90 days).
+No account. The CLI works offline and never sends anything. The website makes the styles in your browser; for anonymous stats it records page views, likes and, when you copy something, what you typed and what you copied.
 
 ## Install the CLI
 
